@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Satan's Raven Church</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Times New Roman", serif;
+        }
+
+        body {
+            background: #000;
+            color: #c2c2c2;
+            line-height: 2;
+        }
+
+        /* 顶部全屏背景：你的烛火祭坛图 */
+        .hero {
+            width: 100%;
+            height: 100vh;
+            background-image: url('https://p3-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/ace2c300899e40189d41d70173423411~tplv-a9rns2rl98-image.image');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            position: relative;
+        }
+
+        .hero::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.78);
+            z-index: 1;
+        }
+
+        .hero > * {
+            z-index: 2;
+            position: relative;
+        }
+
+        .symbols {
+            font-size: 72px;
+            color: #882222;
+            letter-spacing: 20px;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            font-size: 48px;
+            color: #fff;
+            letter-spacing: 8px;
+            font-weight: normal;
+            margin-bottom: 12px;
+        }
+
+        .subtext {
+            font-size: 16px;
+            color: #999;
+            letter-spacing: 4px;
+        }
+
+        /* 导航栏 */
+        .nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+            padding: 30px 20px;
+            background: #0a0a0a;
+            border-bottom: 1px solid #331111;
+        }
+
+        .nav a {
+            color: #bbb;
+            text-decoration: none;
+            padding: 10px 24px;
+            border: 1px solid #442222;
+            transition: 0.3s;
+        }
+
+        .nav a:hover {
+            background: #220a0a;
+            color: #992222;
+        }
+
+        /* 主内容容器 */
+        .container {
+            max-width: 820px;
+            margin: 0 auto;
+            padding: 80px 24px;
+        }
+
+        .section {
+            margin-bottom: 90px;
+            padding: 40px;
+            background: rgba(10,10,10,0.8);
+            border: 1px solid #292929;
+        }
+
+        h2 {
+            color: #992222;
+            font-size: 26px;
+            margin-bottom: 30px;
+            border-left: 4px solid #661111;
+            padding-left: 16px;
+            letter-spacing: 2px;
+        }
+
+        .symbol-row {
+            display: flex;
+            justify-content: center;
+            gap: 32px;
+            font-size: 46px;
+            color: #801a1a;
+            margin: 30px 0;
+        }
+
+        .section p {
+            margin-bottom: 18px;
+            color: #bbbbbb;
+            font-size: 16px;
+            text-indent: 1.2em;
+        }
+
+        /* 暗黑图集：放入你全部5张图 */
+        .gallery {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 24px;
+            margin-top: 30px;
+        }
+        .gallery img {
+            width: 100%;
+            border: 1px solid #331111;
+            border-radius: 2px;
+            filter: brightness(0.85);
+        }
+
+        /* 页脚 */
+        footer {
+            text-align: center;
+            padding: 46px 20px;
+            background: #050505;
+            color: #444;
+            font-size: 13px;
+            letter-spacing: 3px;
+            border-top: 1px solid #151515;
+        }
+    </style>
+</head>
+<body>
+    <!-- 顶部全屏祭坛背景 + 主标题 -->
+    <div class="hero">
+        <div class="symbols">⸸ ✟ ⛧</div>
+        <h1>Welcome to Satan's Raven Church</h1>
+        <div class="subtext">渡鸦栖于暗影 · 灵知归于深渊 ·  Satan is god</div>
+    </div>
+
+    <!-- 导航 -->
+    <div class="nav">
+        <a href="#symbols">圣符秘义</a>
+        <a href="#tenets">祷文</a>
+        <a href="#aesthetic">图集</a>
+        <a href="#faith">信仰</a>
+    </div>
+
+    <div class="container">
+        <!-- 符号板块 -->
+        <div class="section" id="symbols">
+            <h2>圣符秘义 · 异教之印</h2>
+            <div class="symbol-row">⸸ &nbsp;&nbsp; ✟ &nbsp;&nbsp; ⛧</div>
+            <p><strong>利维坦十字 ⸸</strong> 深渊之印，混沌意志的化身，挣脱造物主的桎梏，以自我为唯一神明。</p>
+            <p><strong>倒十字架 ✟</strong> 逆命之符，颠覆虚伪救赎，于尘世之中，寻得属于自身的永恒自由。</p>
+            <p><strong>倒五芒星 ⛧</strong> 左手道圣徽，肉体与灵魂的觉醒，拥抱本能，直面人性深处的暗影。</p>
+        </div>
+
+        <!-- 灵知祷文（诗意神秘学，非TST世俗教义） -->
+        <div class="section" id="tenets">
+            <h2>祷文 · 信条</h2>
+            <p>吾等不信天国虚妄，不拜光明伪善，于黑夜之中窥见真理，于混沌之内寻得神性。</p>
+            <p>撒旦并非恶魔，乃是唤醒灵魂的引路人。</p>
+            <p>人性无分善恶，欲望即是本真，暗影亦是神性，深渊即是归途。</p>
+            <p>以鸦为信使，以烛为微光，以逆命为誓，以自我为永恒。</p>
+            <p>吾等行走于世俗阴影，接纳黑暗，拥抱混沌，在无人看见之处，完成灵魂的秘仪觉醒。</p>
+        </div>
+
+        <!-- 暗黑图集：全部5张你提供的图片 -->
+        <div class="section" id="aesthetic">
+            <h2>暗黑异教美学 · 秘仪图景</h2>
+            <div class="gallery">
+                <img src="https://p3-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/ace2c300899e40189d41d70173423411~tplv-a9rns2rl98-image.image" alt="烛火祭坛">
+                <img src="https://p3-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/4486c300899e40189d41d70173423411~tplv-a9rns2rl98-image.image" alt="逆十字圣饰">
+                <img src="https://p3-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/c300c300899e40189d41d70173423411~tplv-a9rns2rl98-image.image" alt="绞索晚宴秘仪">
+                <img src="https://p3-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/0c70c300899e40189d41d70173423411~tplv-a9rns2rl98-image.image" alt="渡鸦与巴弗灭">
+                <img src="https://p3-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/cf48c300899e40189d41d70173423411~tplv-a9rns2rl98-image.image" alt="无头者的暗夜盛宴">
+            </div>
+        </div>
+
+        <!-- 信仰理念 -->
+        <div class="section" id="faith">
+            <h2>暗夜信仰 · 共同体之心</h2>
+            <p>这里是诺斯替的深渊，是路西法的微光，是异教灵魂的栖居之地。</p>
+            <p>我们宣扬仇恨，沉溺极端，只在暗黑之中，追寻古老神秘学的诗意与灵知。</p>
+            <p>以鸦为名，以夜为袍，以逆命为誓，在此处，暗影即是神性，混沌即是自由。</p>
+        </div>
+    </div>
+
+    <footer>
+        SATAN'S RAVEN CHURCH © 2026 · Satanic Raven · The Satan be with us.
+    </footer>
+</body>
+</html>
